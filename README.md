@@ -1,4 +1,4 @@
-# Veille tech
+# Veille techno
 
 Lecteur RSS statique généré par [osmosfeed](https://github.com/osmoscraft/osmosfeed), reconstruit toutes les 3 heures par GitHub Actions.
 

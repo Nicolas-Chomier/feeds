@@ -1,5 +1,5 @@
 # Référence : https://github.com/osmoscraft/osmosfeed/blob/master/docs/osmosfeed-yaml-reference.md
-siteTitle: "Veille tech · Nico Chr"
+siteTitle: "Veille techno"
 timezone: Europe/Paris
 cacheUrl: https://nicolas-chomier.github.io/feeds/cache.json
 cacheMaxDays: 30

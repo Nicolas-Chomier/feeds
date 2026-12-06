@@ -1,0 +1,34 @@
+<link rel="stylesheet" href="/assets/nc.css">
+<style>
+/* Charte Nico Chr appliquée au lecteur osmosfeed */
+:root{
+  --font-family-default:var(--nc-sans);
+  --body-color:var(--nc-ink-2);--body-bg:var(--nc-shell);--body-padding:0 max(4vw,16px) 40px;--body-stack-gap:28px;
+  --card-bg:var(--nc-paper);--card-border-color:var(--nc-line);--card-radius:10px;--card-padding:18px 20px;
+  --article-title-color:var(--nc-ink);--article-title-expanded-color:var(--nc-ink);
+  --article-summary-color:var(--nc-ink-2);--article-summary-hover-color:var(--nc-ink);
+  --article-reading-time-color:var(--nc-ink-3);--article-image-border-color:var(--nc-line);--article-image-radius:6px;
+  --accordion-marker-color:var(--nc-accent);--accordion-marker-expanded-color:var(--nc-accent);
+  --accordion-content-rail-color:var(--nc-line);--accordion-content-hover-rail-color:var(--nc-accent);
+  --daily-heading-color:var(--nc-ink);--daily-heading-hover-color:var(--nc-accent);
+  --source-name-color:var(--nc-accent);--source-name-hover-color:var(--nc-accent-2);
+  --source-link-color:var(--nc-ink-3);--source-link-hover-color:var(--nc-ink);
+  --footer-color:var(--nc-ink-3);--footer-link-hover-color:var(--nc-accent);
+}
+body>.nc-bar{margin:0 calc(-1 * max(4vw,16px))}
+body>section,body>footer,.nc-intro{width:100%;max-width:960px;margin-inline:auto}
+.nc-intro{padding-top:28px}
+.nc-intro p{margin:0;font:500 11px/1.4 var(--nc-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--nc-ink-3)}
+.nc-intro h1{margin:8px 0 0;font-size:clamp(30px,4.6vw,46px);line-height:1.05;letter-spacing:-.04em;color:var(--nc-ink)}
+.nc-intro h1 em{font-style:normal;color:var(--nc-accent)}
+.daily-heading{font-size:2.6rem;letter-spacing:-.03em}
+.daily-heading-toggle{text-transform:capitalize;padding:0}
+.daily-heading-toggle__date{font:500 1.2rem var(--nc-mono);letter-spacing:.12em;color:var(--nc-ink-3)}
+.sources.card{border:1px solid var(--nc-line);background:var(--nc-line)}
+.source-heading__name{font:600 1.1rem/1.4 var(--nc-mono);letter-spacing:.12em;text-transform:uppercase}
+.source-heading__link{font:500 1.2rem var(--nc-mono)}
+.article-expander__title{font-size:1.8rem;letter-spacing:-.015em}
+.article-summary-link{font-size:1.5rem}
+.article-summary-box-inner{font-size:1.5rem}
+footer{font:500 1.1rem var(--nc-mono);letter-spacing:.08em;text-transform:uppercase}
+</style>

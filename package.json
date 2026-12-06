@@ -1,0 +1,11 @@
+{
+  "name": "feeds",
+  "private": true,
+  "description": "Lecteur RSS statique généré par osmosfeed",
+  "scripts": {
+    "build": "osmosfeed"
+  },
+  "dependencies": {
+    "@osmoscraft/osmosfeed": "^1.15.1"
+  }
+}

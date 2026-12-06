@@ -1,0 +1,31 @@
+# Référence : https://github.com/osmoscraft/osmosfeed/blob/master/docs/osmosfeed-yaml-reference.md
+siteTitle: "Veille tech · Nicolas Chomier"
+timezone: Europe/Paris
+cacheUrl: https://nicolas-chomier.github.io/feeds/cache.json
+cacheMaxDays: 30
+
+sources:
+  # React / Next.js / TypeScript
+  - href: https://react.dev/rss.xml
+  - href: https://nextjs.org/feed.xml
+  - href: https://devblogs.microsoft.com/typescript/feed/
+  - href: https://vercel.com/atom
+  - href: https://www.joshwcomeau.com/rss.xml
+  - href: https://kentcdodds.com/blog/rss.xml
+
+  # IA / LLM
+  - href: https://simonwillison.net/atom/everything/
+  - href: https://huggingface.co/blog/feed.xml
+  - href: https://www.latent.space/feed
+  - href: https://openai.com/news/rss.xml
+
+  # Web / CSS / front
+  - href: https://web.dev/static/blog/feed.xml
+  - href: https://developer.chrome.com/static/blog/feed.xml
+  - href: https://css-tricks.com/feed/
+  - href: https://www.smashingmagazine.com/feed/
+
+  # Actu tech FR
+  - href: https://korben.info/feed
+  - href: https://www.journalduhacker.net/rss
+  - href: https://next.ink/feed/
